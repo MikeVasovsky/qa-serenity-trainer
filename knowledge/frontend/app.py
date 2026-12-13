@@ -10,7 +10,12 @@ import streamlit as st
 
 from components.theme import apply_theme
 
-st.set_page_config(page_title="Workbench Knowledge", page_icon="🧪", layout="wide")
+st.set_page_config(
+    page_title="Workbench Knowledge",
+    page_icon="🧪",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
 apply_theme()
 
 # Порядок страниц должен совпадать с NAV_ORDER и SELFCHECK_ORDER

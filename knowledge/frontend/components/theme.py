@@ -220,8 +220,9 @@ h2, h3 {{
     border-radius: 14px;
 }}
 
-/* ── скрыть служебный тулбар Streamlit (кнопка Deploy) ─────────── */
-[data-testid="stAppDeployButton"], [data-testid="stToolbar"] {{
+/* ── скрыть кнопку Deploy; сам тулбар нельзя: в нём кнопка
+   раскрытия свернутого сайдбара (stExpandSidebarButton) ─────── */
+[data-testid="stAppDeployButton"] {{
     display: none !important;
 }}
 
